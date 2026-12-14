@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AMUTHAM - Pure vegetarian South Indian cuisine. Tradition in every taste.">
+  <title>AMUTHAM | Tradition in Every Taste</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">AMUTHAM<span>.</span><small>PURE VEGETARIAN</small></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="navbar" id="navbar">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#reservation">Book a Table</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">PURE VEGETARIAN · SOUTH INDIAN CUISINE</p>
+        <h1>Tradition in<br><em>Every Taste.</em></h1>
+        <p class="hero-copy">Discover the comforting flavours of South India, thoughtfully prepared with fresh ingredients and a love for tradition.</p>
+        <div class="hero-actions"><a class="button button-gold" href="#menu">Explore Our Menu</a><a class="button button-outline" href="#about">Our Story</a></div>
+      </div>
+      <div class="hero-note">FRESHLY PREPARED · ALWAYS VEGETARIAN</div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-photo image-frame"><img src="assets/south-indian-thali.png" alt="Traditional Indian vegetarian meal"></div>
+      <div class="about-copy"><p class="eyebrow">A WARM WELCOME</p><h2>Rooted in tradition.<br><em>Made with care.</em></h2>
+        <p>At AMUTHAM, we celebrate the vibrant food heritage of South India. Our fictional restaurant brings together familiar recipes, fresh ingredients and the simple joy of sharing a delicious vegetarian meal.</p>
+        <p>From a comforting breakfast to a generous traditional thali, every dish is inspired by the flavours we grew up loving.</p>
+        <a class="text-link" href="#menu">Discover our menu <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-heading"><p class="eyebrow">FAVOURITES FROM OUR KITCHEN</p><h2>Our <em>Menu</em></h2><p>A selection of South Indian vegetarian classics. Sample prices for this project.</p></div>
+      <div class="menu-tabs" role="group" aria-label="Filter menu"><button class="tab active" data-filter="all">All</button><button class="tab" data-filter="breakfast">Breakfast</button><button class="tab" data-filter="meals">Meals</button><button class="tab" data-filter="snacks">Snacks</button><button class="tab" data-filter="drinks">Drinks</button></div>
+      <div class="menu-grid">
+        <article class="food-card" data-category="breakfast"><img src="assets/masala-dosa.png" alt="Masala dosa"><div class="food-info"><div><h3>Masala Dosa</h3><p>Crisp golden dosa with spiced potato masala.</p></div><strong>₹120</strong></div></article>
+        <article class="food-card" data-category="breakfast"><img src="assets/south-indian-breakfast.png" alt="Steamed idlis with sambar and chutneys"><div class="food-info"><div><h3>Idli & Sambar</h3><p>Soft steamed idlis, sambar and chutneys.</p></div><strong>₹80</strong></div></article>
+        <article class="food-card" data-category="meals"><img src="assets/south-indian-thali.png" alt="Traditional vegetarian South Indian thali with rice and sides"><div class="food-info"><div><h3>South Indian Meals</h3><p>A hearty vegetarian meal with traditional sides.</p></div><strong>₹180</strong></div></article>
+        <!-- Photo: Ravi Talwar, "Medu Vada with chutnies", CC BY 2.0 (resized): https://commons.wikimedia.org/wiki/File:Medu_Vada_with_chutnies.jpg | https://creativecommons.org/licenses/by/2.0/ -->
+        <article class="food-card" data-category="snacks"><img src="assets/medu-vada.jpg" alt="Golden medu vada served with chutneys"><div class="food-info"><div><h3>Medu Vada</h3><p>Crispy outside, soft inside, served with chutney.</p></div><strong>₹70</strong></div></article>
+        <!-- Photo: Guilhem Vellut, "Vegetable Samosa", CC BY 2.0 (resized): https://commons.wikimedia.org/wiki/File:Vegetable_Samosa,_Black_Pinky,_Paris_14_February_2017.jpg | https://creativecommons.org/licenses/by/2.0/ -->
+        <article class="food-card" data-category="snacks"><img src="assets/vegetable-samosa.jpg" alt="Vegetable samosas served with chutney"><div class="food-info"><div><h3>Vegetable Samosa</h3><p>Flaky pastry filled with seasoned vegetables.</p></div><strong>₹60</strong></div></article>
+        <!-- Photo: Dev Jadiya, "South Indian filter coffee served in traditional stainless steel davara and tumbler", CC BY-SA 4.0 (resized): https://commons.wikimedia.org/wiki/File:South_Indian_filter_coffee_served_in_traditional_stainless_steel_davara_and_tumbler_at_Rameshwaram_Cafe_in_Bengaluru_Airport,_India.jpg | https://creativecommons.org/licenses/by-sa/4.0/ -->
+        <article class="food-card" data-category="drinks"><img src="assets/filter-coffee.jpg" alt="South Indian filter coffee in a traditional steel tumbler and davara"><div class="food-info"><div><h3>Filter Coffee</h3><p>Rich South Indian coffee, served hot.</p></div><strong>₹45</strong></div></article>
+      </div>
+      <p class="menu-disclaimer">Menu and prices shown are illustrative sample content for the fictional AMUTHAM project.</p>
+    </section>
+
+    <section class="gallery-section section" id="gallery">
+      <div class="section-heading"><p class="eyebrow">A FEAST FOR THE EYES</p><h2>Moments at <em>AMUTHAM</em></h2><p>A glimpse of the food and traditions that inspire us.</p></div>
+      <div class="gallery-grid">
+        <img src="assets/masala-dosa.png" alt="Dosa served fresh">
+        <img src="assets/south-indian-breakfast.png" alt="Idli and chutney">
+        <img src="assets/south-indian-thali.png" alt="Traditional vegetarian meal">
+        <img src="assets/restaurant-interior.png" alt="Indian vegetarian dish">
+      </div>
+    </section>
+
+    <section class="reviews-section section" id="reviews">
+      <div class="section-heading"><p class="eyebrow">KIND WORDS</p><h2>Guest <em>Notes</em></h2><p>Sample testimonials for the fictional restaurant concept.</p></div>
+      <div class="reviews-grid">
+        <article class="review-card"><div class="stars">★★★★★</div><p>“Comforting South Indian flavours and a lovely traditional feel.”</p><h3>Priya S.</h3></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>“The dosa and chutneys make a wonderful combination.”</p><h3>Arun K.</h3></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>“A welcoming concept for anyone who enjoys vegetarian food.”</p><h3>Meena R.</h3></article>
+      </div>
+    </section>
+
+    <section class="reservation section" id="reservation">
+      <div><p class="eyebrow">SAVE YOUR SEAT</p><h2>Gather around<br><em>the table.</em></h2><p>Planning a meal with family or friends? Send us a reservation request.</p></div>
+      <form id="reservationForm" class="reservation-form">
+        <label>Your name<input id="customerName" type="text" placeholder="Enter your name" required></label>
+        <label>Phone number<input id="customerPhone" type="tel" placeholder="Enter your phone number" required></label>
+        <label>Date<input id="bookingDate" type="date" required></label>
+        <label>Number of guests<select id="guests" required><option value="">Select guests</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>More than 6</option></select></label>
+        <button class="button button-gold" type="submit">Request a Reservation</button>
+        <p class="form-note">Demo only: submitting this form does not create a real booking.</p>
+      </form>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="section-heading"><p class="eyebrow">COME SAY HELLO</p><h2>Visit <em>AMUTHAM</em></h2><p>We look forward to welcoming you.</p></div>
+      <div class="contact-grid">
+        <article class="contact-card"><span class="contact-icon">⌖</span><h3>Our Address</h3><p>24, Anna Nagar Main Road,<br>Chennai, Tamil Nadu 600040</p></article>
+        <article class="contact-card"><span class="contact-icon">◷</span><h3>Opening Hours</h3><p>Monday – Sunday<br>7:00 AM – 10:30 PM</p></article>
+        <article class="contact-card"><span class="contact-icon">☎</span><h3>Call Us</h3><p><a href="tel:+919000012345">+91 90000 12345</a></p></article>
+        <article class="contact-card"><span class="contact-icon">✉</span><h3>Email Us</h3><p><a href="mailto:hello@amuthamrestaurant.in">hello@amuthamrestaurant.in</a></p></article>
+      </div>
+      <p class="fiction-note">AMUTHAM is a fictional student project. Address, phone number, email, menu, prices and testimonials are sample details, not verified business information.</p>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="logo" href="#home">AMUTHAM<span>.</span></a><p>Tradition in Every Taste.</p><p>© 2026 AMUTHAM · Fictional restaurant website project</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
