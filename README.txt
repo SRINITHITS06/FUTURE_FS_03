@@ -1,29 +1,130 @@
-AMUTHAM RESTAURANT WEBSITE
-==========================
+# 🍽️ AMUTHAM - South Indian Vegetarian Restaurant Website
 
-A responsive, fictional premium South Indian vegetarian restaurant website.
+A premium, responsive website designed for **AMUTHAM**, a fictional South Indian pure vegetarian restaurant. The website showcases traditional food, restaurant information, menu items, customer reviews, and contact details through an elegant user interface.
 
-FILES
------
-index.html  Website structure and content
-style.css   Maroon, cream and antique-gold styling; responsive layouts
-script.js   Mobile navigation, menu category filters and demo reservation form
+## 🌐 Live Website
 
-HOW TO RUN
-----------
-1. Extract this ZIP file.
-2. Open the AMUTHAM_Restaurant folder in Visual Studio Code.
-3. Open index.html in a browser, or install the Live Server extension in VS Code.
-4. Right-click index.html and choose "Open with Live Server".
+**Live Demo:** https://srinithits06.github.io/FUTURE\_FS\_03/
 
-IMPORTANT
----------
-AMUTHAM is a fictional student project. The address, phone number, email,
-menu items, prices and testimonials are sample content supplied for the demo.
-The reservation form is frontend-only and does not create real bookings.
-Images are loaded from Unsplash and Google Fonts are loaded from Google Fonts,
-so an internet connection is needed for those assets.
+The website is deployed using **GitHub Pages** and is publicly accessible.
 
+## 💻 GitHub Repository
 
-PREMIUM IMAGE UPDATE
-The assets folder contains four original AI-generated images for the fictional AMUTHAM restaurant website. The HTML and CSS now use these local image files, so they do not depend on the previous Unsplash photo URLs. Keep the assets folder beside index.html, style.css and script.js.
+**Source Code:** https://github.com/SRINITHITS06/FUTURE\_FS\_03
+
+## 🏢 Project Overview
+
+AMUTHAM is a restaurant website developed as part of the **SRI FUTUREINTERN Internship Program**, under **Task 3: Local Business Website \& Live Pitch Project**.
+
+The objective is to create a professional online presence for a local business and demonstrate how a website can help attract customers and improve business visibility.
+
+## ✨ Features
+
+- Premium traditional South Indian design
+- Responsive layout for desktop and mobile devices
+- Home and About sections
+- Food menu with images
+- Restaurant photo gallery
+- Customer reviews section
+- Contact information and location
+- Interactive navigation
+- Reservation form demonstration
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Visual Studio Code
+- Git and GitHub
+- GitHub Pages
+
+## 📂 Project Structure
+
+``` text
+AMUTHAM_Restaurant/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+│
+└── assets/
+    ├── filter-coffee.jpg
+    ├── masala-dosa.png
+    ├── medu-vada.jpg
+    ├── restaurant-interior.png
+    ├── south-indian-breakfast.png
+    ├── south-indian-thali.png
+    └── vegetable-samosa.jpg
+```
+
+## 🚀 How to Run the Project Locally
+
+1. Clone the repository:
+
+``` bash
+git clone https://github.com/SRINITHITS06/FUTURE_FS_03.git
+```
+
+2. Navigate to the project folder:
+
+``` bash
+cd FUTURE_FS_03
+```
+
+3. Open the folder in Visual Studio Code.
+4. Open `index.html` using the Live Server extension.
+5. The website will open in your browser.
+
+## 🌍 Deployment
+
+The project is deployed using **GitHub Pages**.
+
+**Live URL:** https://srinithits06.github.io/FUTURE\_FS\_03/
+
+## 💡 Business Value
+
+This website demonstrates how a restaurant can:
+
+- Build a professional online presence.
+- Showcase food and menu items to potential customers.
+- Improve customer awareness and engagement.
+- Display contact information and business details.
+- Create a positive first impression and encourage customer visits.
+
+## 📍 Restaurant Information
+
+**AMUTHAM - Pure Vegetarian Restaurant**
+
+- **Address:** 24, Anna Nagar Main Road, Chennai, Tamil Nadu 600040
+- **Opening Hours:** 7:00 AM – 10:30 PM
+- **Phone:** +91 90000 12345
+- **Email:** hello@amuthamrestaurant.in
+
+*Note: AMUTHAM is a fictional business created for this internship project. All restaurant details and contact information are demonstration content.*
+
+## 👩‍💻 Developer
+
+Developed as part of the **SRI FUTUREINTERN Internship Program**.
+
+**GitHub:** https://github.com/SRINITHITS06
+
+**LinkedIn:** https://www.linkedin.com/in/srinithi-ts-6841973a4
+
+## 📌 Project Details
+
+- **Internship:** SRI FUTUREINTERN
+- **Task:** Task 03
+- **Project:** Local Business Website \& Live Pitch Project
+- **Domain:** Full Stack Web Development
+
+## 📊 Project Status
+
+**Completed:** Frontend restaurant website demonstration.
+
+The reservation form is a demonstration feature and does not confirm real restaurant bookings.
+
+---
+
+⭐ Thank you for visiting the AMUTHAM project repository!
