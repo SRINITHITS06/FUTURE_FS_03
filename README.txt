@@ -1,85 +1,63 @@
-# AMUTHAM - South Indian Vegetarian Restaurant Website
+# 🍽️ AMUTHAM - South Indian Vegetarian Restaurant Website
 
-A premium, responsive website designed for AMUTHAM, a fictional South Indian pure vegetarian restaurant. The website showcases traditional food, restaurant information, menu items, customer reviews, and contact details through an elegant user interface.
+A premium, responsive restaurant website designed to showcase AMUTHAM, a traditional South Indian pure vegetarian restaurant.
 
-## 🍽️ Project Overview
+## 🏠 About the Project
 
-AMUTHAM is a restaurant website project developed as part of the SRI FUTUREINTERN internship, under **Task 3: Local Business Website & Live Pitch Project**.
+AMUTHAM is a modern restaurant website developed as part of the **SRI FUTUREINTERN Internship - Task 3: Local Business Website \& Live Pitch Project**.
 
-The goal is to create a professional online presence for a local restaurant and demonstrate how a website can help a business attract customers and improve its visibility.
+The website provides an elegant online presence for a South Indian vegetarian restaurant, featuring its menu, food gallery, customer reviews, restaurant information, and contact details.
+
+## 🚀 Live Website
+
+**Website:** https://srinithits06.github.io/FUTURE\_FS\_03/
 
 ## ✨ Features
 
 - Premium traditional South Indian design
-- Responsive layout for desktop and mobile
+- Fully responsive website
 - Home and About sections
 - Food menu with images
 - Restaurant photo gallery
 - Customer reviews section
 - Contact information and location
-- Interactive navigation
-- Reservation form demonstration
+- Attractive user interface
+- Mobile-friendly navigation
 
 ## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- Visual Studio Code
 
 ## 📂 Project Structure
 
-```text
-AMUTHAM_Restaurant/
+``` text
+AMUTHAM/
 │
 ├── index.html
 ├── style.css
 ├── script.js
-├── README.md
-│
-└── assets/
-    ├── filter-coffee.jpg
-    ├── masala-dosa.png
-    ├── medu-vada.jpg
-    ├── restaurant-interior.png
-    ├── south-indian-breakfast.png
-    ├── south-indian-thali.png
-    └── vegetable-samosa.jpg
+└── README.md
 ```
 
-## 🚀 How to Run the Project
+## 🎯 Project Objective
 
-1. Download or clone this repository.
-2. Open the project folder in Visual Studio Code.
-3. Open `index.html`.
-4. Run the website using the Live Server extension.
+The main objective is to create a professional online presence for a local restaurant and demonstrate how a website can help businesses attract customers and improve their digital visibility.
 
-## 💡 Business Value
+## 👩‍💻 Developed By
 
-This website demonstrates how a restaurant can:
+**Srinithi T S**
 
-- Build a professional online presence.
-- Showcase its food and menu to potential customers.
-- Improve customer awareness and engagement.
-- Display contact information and business details.
-- Create a better first impression and encourage customer visits.
+B.Tech Information Technology  
+SRM Institute of Science and Technology
 
-## 📍 Restaurant Information
+## 📌 Internship
 
-**AMUTHAM - Pure Vegetarian Restaurant**
+**Organization:** SRI FUTUREIN
 
-- Address: 24, Anna Nagar Main Road, Chennai, Tamil Nadu 600040
-- Opening Hours: 7:00 AM – 10:30 PM
-- Phone: +91 90000 12345
-- Email: hello@amuthamrestaurant.in
+**Project:** Task 3 - Local Business Website \& Live Pitch Project
 
-*Note: AMUTHAM is a fictional business created for this internship project. Contact details and restaurant information are demonstration content.*
+---
 
-## 👩‍💻 Developer
-
-Developed as part of the **SRI FUTUREINTERN Internship Program**.
-
-## 📌 Project Status
-
-Completed: Frontend restaurant website demonstration.
-
+⭐ If you like this project, feel free to explore the repository!
