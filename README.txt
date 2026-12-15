@@ -10,7 +10,7 @@ The website provides an elegant online presence for a South Indian vegetarian re
 
 ## 🚀 Live Website
 
-**Website:** https://srinithits06.github.io/FUTURE\_FS\_03/
+**Website:** https://srinithits06.github.io/FUTURE_FS_03/
 
 ## ✨ Features
 
