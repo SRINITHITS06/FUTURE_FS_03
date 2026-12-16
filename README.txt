@@ -4,7 +4,7 @@ A premium, responsive restaurant website designed to showcase AMUTHAM, a traditi
 
 ## 🏠 About the Project
 
-AMUTHAM is a modern restaurant website developed as part of the **SRI FUTUREINTERN Internship - Task 3: Local Business Website \& Live Pitch Project**.
+AMUTHAM is a modern restaurant website developed as part of the ** Future Interns Internship - Task 3: Local Business Website \& Live Pitch Project**.
 
 The website provides an elegant online presence for a South Indian vegetarian restaurant, featuring its menu, food gallery, customer reviews, restaurant information, and contact details.
 
@@ -54,7 +54,7 @@ SRM Institute of Science and Technology
 
 ## 📌 Internship
 
-**Organization:** SRI FUTUREIN
+**Organization:** Future Interns
 
 **Project:** Task 3 - Local Business Website \& Live Pitch Project
 
